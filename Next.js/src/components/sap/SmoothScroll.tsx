@@ -25,7 +25,7 @@ export function SmoothScroll({ children }: { children: ReactNode }) {
       duration: 1.1,
       easing: (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true,
-      wheelMultiplier: 1,
+      wheelMultiplier: 2.5,
       touchMultiplier: 1.5,
       lerp: 0.08,
       // Automatically allow native scroll inside nested scrollable containers

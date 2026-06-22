@@ -21,14 +21,7 @@ export function BrandHeader() {
         <div
           className="flex items-center gap-3"
         >
-          <Image
-            src="/hoh-logo.png"
-            alt="House of Hiranandani"
-            width={200}
-            height={50}
-            priority
-            className="h-9 w-auto sm:h-10"
-          />
+      <img src="/sap-hierarchy/hoh-logo.png" alt="Logo" className="w-[120px] h-auto" />
         </div>
 
         <div className="flex items-center gap-2">

@@ -202,11 +202,9 @@ export function HierarchyExplorer() {
 function FooterStrip() {
   return (
     <footer className="mt-10 flex items-center justify-between border-t border-border pt-5">
-      <Image
-        src="/hoh-footer-logo.webp"
+            <img
+        src="/sap-hierarchy/hoh-footer-logo.webp"
         alt="House of Hiranandani"
-        width={120}
-        height={60}
         className="h-7 w-auto opacity-80"
       />
       <span className="text-[10.5px] uppercase tracking-wider text-muted-foreground">
