@@ -1,0 +1,1118 @@
+[
+  {
+    "name": "Engineering Cost",
+    "level": 1,
+    "BUDGET": 5644512495,
+    "ACTUAL_COSTS": 534208491,
+    "COMMITMENT": 4884230885,
+    "ASSIGNED": 5418439378,
+    "BUDGET_AVAIL": 226073122,
+    "ORIGINAL_BUDGET": 0,
+    "children": [
+      {
+        "name": "Consultancy Cost",
+        "level": 2,
+        "BUDGET": 159928688,
+        "ACTUAL_COSTS": 22623674,
+        "COMMITMENT": 18985983,
+        "ASSIGNED": 41609658,
+        "BUDGET_AVAIL": 118319031,
+        "ORIGINAL_BUDGET": 0,
+        "children": [
+          {
+            "name": "Architects",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Other Consultant",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Structural Fees",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "MEP Service",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          }
+        ]
+      },
+      {
+        "name": "Contingency",
+        "level": 2,
+        "BUDGET": 0,
+        "ACTUAL_COSTS": 0,
+        "COMMITMENT": 0,
+        "ASSIGNED": 0,
+        "BUDGET_AVAIL": 0,
+        "ORIGINAL_BUDGET": 0,
+        "children": []
+      },
+      {
+        "name": "Elevation Work",
+        "level": 2,
+        "BUDGET": 3480722,
+        "ACTUAL_COSTS": 0,
+        "COMMITMENT": 3480722,
+        "ASSIGNED": 3480722,
+        "BUDGET_AVAIL": 0,
+        "ORIGINAL_BUDGET": 0,
+        "children": []
+      },
+      {
+        "name": "Escalation",
+        "level": 2,
+        "BUDGET": 0,
+        "ACTUAL_COSTS": 0,
+        "COMMITMENT": 0,
+        "ASSIGNED": 0,
+        "BUDGET_AVAIL": 0,
+        "ORIGINAL_BUDGET": 0,
+        "children": []
+      },
+      {
+        "name": "Excavation",
+        "level": 2,
+        "BUDGET": 294544989,
+        "ACTUAL_COSTS": 76970288,
+        "COMMITMENT": 183925251,
+        "ASSIGNED": 260895538,
+        "BUDGET_AVAIL": 33649450,
+        "ORIGINAL_BUDGET": 0,
+        "children": []
+      },
+      {
+        "name": "External Development",
+        "level": 2,
+        "BUDGET": 11884604,
+        "ACTUAL_COSTS": 8663,
+        "COMMITMENT": 11875605,
+        "ASSIGNED": 11884267,
+        "BUDGET_AVAIL": 337,
+        "ORIGINAL_BUDGET": 0,
+        "children": []
+      },
+      {
+        "name": "Finishing Works",
+        "level": 2,
+        "BUDGET": 55946365,
+        "ACTUAL_COSTS": 179841,
+        "COMMITMENT": 55318192,
+        "ASSIGNED": 55498033,
+        "BUDGET_AVAIL": 448333,
+        "ORIGINAL_BUDGET": 0,
+        "children": [
+          {
+            "name": "Add Ons (Other",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Air Conditioning",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Doors",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Entrance Lobby",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Fabrication work",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "False Ceiling",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Modular Kitchen",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Painting Work",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Windows",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Flooring , Marble & Tiles",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Amenities / Club House",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          }
+        ]
+      },
+      {
+        "name": "IGBC Cost",
+        "level": 2,
+        "BUDGET": 0,
+        "ACTUAL_COSTS": 0,
+        "COMMITMENT": 0,
+        "ASSIGNED": 0,
+        "BUDGET_AVAIL": 0,
+        "ORIGINAL_BUDGET": 0,
+        "children": []
+      },
+      {
+        "name": "MEP Work",
+        "level": 2,
+        "BUDGET": 59023013,
+        "ACTUAL_COSTS": 23324217,
+        "COMMITMENT": 13952859,
+        "ASSIGNED": 37277076,
+        "BUDGET_AVAIL": 21745936,
+        "ORIGINAL_BUDGET": 0,
+        "children": [
+          {
+            "name": "DG",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Electrical",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Elevators",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Fire Fighting",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "HVAC & Ventillation",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Low Voltage",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Parking Management",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Plumbing",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "STP",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Mechanical Works",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Cp & Sanitary Fittings",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Electricity, Water Charges & Rain Water Harvesting",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          }
+        ]
+      },
+      {
+        "name": "Safety",
+        "level": 2,
+        "BUDGET": 282768,
+        "ACTUAL_COSTS": 226313,
+        "COMMITMENT": 44502,
+        "ASSIGNED": 270815,
+        "BUDGET_AVAIL": 11953,
+        "ORIGINAL_BUDGET": 0,
+        "children": []
+      },
+      {
+        "name": "Site Establishment",
+        "level": 2,
+        "BUDGET": 94432473,
+        "ACTUAL_COSTS": 70867534,
+        "COMMITMENT": 13285511,
+        "ASSIGNED": 84153045,
+        "BUDGET_AVAIL": 10279429,
+        "ORIGINAL_BUDGET": 0,
+        "children": [
+          {
+            "name": "Site Establishment (Other",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Fencing Work",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Garden Development",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          }
+        ]
+      },
+      {
+        "name": "Structural Works",
+        "level": 2,
+        "BUDGET": 4615776870,
+        "ACTUAL_COSTS": 156754723,
+        "COMMITMENT": 4457250194,
+        "ASSIGNED": 4614004920,
+        "BUDGET_AVAIL": 1771955,
+        "ORIGINAL_BUDGET": 0,
+        "children": [
+          {
+            "name": "Waterproofing",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Civil Work",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Form Work / Shuttering",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          }
+        ]
+      },
+      {
+        "name": "Shore Piling Works",
+        "level": 2,
+        "BUDGET": 349212003,
+        "ACTUAL_COSTS": 183253238,
+        "COMMITMENT": 126112066,
+        "ASSIGNED": 309365304,
+        "BUDGET_AVAIL": 39846698,
+        "ORIGINAL_BUDGET": 0,
+        "children": []
+      }
+    ]
+  },
+  {
+    "name": "Finance",
+    "level": 1,
+    "BUDGET": 290896832,
+    "ACTUAL_COSTS": 15909929,
+    "COMMITMENT": 0,
+    "ASSIGNED": 15909929,
+    "BUDGET_AVAIL": 274986903,
+    "ORIGINAL_BUDGET": 0,
+    "children": [
+      {
+        "name": "Finance",
+        "level": 2,
+        "BUDGET": 290896832,
+        "ACTUAL_COSTS": 15909929,
+        "COMMITMENT": 0,
+        "ASSIGNED": 15909929,
+        "BUDGET_AVAIL": 274986903,
+        "ORIGINAL_BUDGET": 0,
+        "children": [
+          {
+            "name": "Consultancy",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Gen. Overheads",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Loan Interest",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Land",
+    "level": 1,
+    "BUDGET": 3564965445,
+    "ACTUAL_COSTS": 705742889,
+    "COMMITMENT": 0,
+    "ASSIGNED": 705742889,
+    "BUDGET_AVAIL": 2859222556,
+    "ORIGINAL_BUDGET": 0,
+    "children": [
+      {
+        "name": "Land",
+        "level": 2,
+        "BUDGET": 3564965445,
+        "ACTUAL_COSTS": 705742889,
+        "COMMITMENT": 0,
+        "ASSIGNED": 705742889,
+        "BUDGET_AVAIL": 2859222556,
+        "ORIGINAL_BUDGET": 0,
+        "children": [
+          {
+            "name": "Fungible Compensatory FSI Premium",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Land",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Premium FSI",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "TDR Purchase",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Stamp Duty & Reg.",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Overheads",
+    "level": 1,
+    "BUDGET": 673495043,
+    "ACTUAL_COSTS": 42356031,
+    "COMMITMENT": 13869732,
+    "ASSIGNED": 56225764,
+    "BUDGET_AVAIL": 617269280,
+    "ORIGINAL_BUDGET": 0,
+    "children": [
+      {
+        "name": "Overheads",
+        "level": 2,
+        "BUDGET": 673495043,
+        "ACTUAL_COSTS": 42356031,
+        "COMMITMENT": 13869732,
+        "ASSIGNED": 56225764,
+        "BUDGET_AVAIL": 617269280,
+        "ORIGINAL_BUDGET": 0,
+        "children": [
+          {
+            "name": "A/c & Finance",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Admin & IFM",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "BD",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Gen. Overheads",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Horticulture",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "HR",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "IT",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Legal",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Md'S Office",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Permission Cost",
+    "level": 1,
+    "BUDGET": 2570335791,
+    "ACTUAL_COSTS": 1168787847,
+    "COMMITMENT": 0,
+    "ASSIGNED": 1168787847,
+    "BUDGET_AVAIL": 1401547944,
+    "ORIGINAL_BUDGET": 0,
+    "children": [
+      {
+        "name": "Permission Cost",
+        "level": 2,
+        "BUDGET": 2570335791,
+        "ACTUAL_COSTS": 1168787847,
+        "COMMITMENT": 0,
+        "ASSIGNED": 1168787847,
+        "BUDGET_AVAIL": 1401547944,
+        "ORIGINAL_BUDGET": 0,
+        "children": [
+          {
+            "name": "CFO-Fees / Charges",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Collector Departments Payment",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Consultancy",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Development Cess",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Development/MRTP Charges (Land & Const.",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Electricity Authority Charges",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "EWC / ESC Charges",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Gen. Permission",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Govt. Taxes",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Infrastructure Charges",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "IOD-Scrutiny Fees & Deposit",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "MOEF & MPCB Fees",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Muncipal Charges",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "N.A. Tax",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "OID Labour Cess",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Open Space Deficiency",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Other Charges",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Other Noc / Remarks /Prorata Charges Etc",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "PCO / Insectiside Charges",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Property Tax",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Remark / Noc Charges",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Royalty",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Staircase / Lift / Lobby Premium",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Vacant Land Tax",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Water Charges",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Sales & Marketing",
+    "level": 1,
+    "BUDGET": 876906366,
+    "ACTUAL_COSTS": 79134197,
+    "COMMITMENT": 18055866,
+    "ASSIGNED": 97190062,
+    "BUDGET_AVAIL": 779716304,
+    "ORIGINAL_BUDGET": 0,
+    "children": [
+      {
+        "name": "Sales & Marketing",
+        "level": 2,
+        "BUDGET": 876906366,
+        "ACTUAL_COSTS": 79134197,
+        "COMMITMENT": 18055866,
+        "ASSIGNED": 97190062,
+        "BUDGET_AVAIL": 779716304,
+        "ORIGINAL_BUDGET": 0,
+        "children": []
+      }
+    ]
+  },
+  {
+    "name": "SFSG Cost",
+    "level": 1,
+    "BUDGET": 149957108,
+    "ACTUAL_COSTS": 114051613,
+    "COMMITMENT": 26158206,
+    "ASSIGNED": 140209819,
+    "BUDGET_AVAIL": 9747289,
+    "ORIGINAL_BUDGET": 0,
+    "children": [
+      {
+        "name": "SFSG Cost",
+        "level": 2,
+        "BUDGET": 149957108,
+        "ACTUAL_COSTS": 114051613,
+        "COMMITMENT": 26158206,
+        "ASSIGNED": 140209819,
+        "BUDGET_AVAIL": 9747289,
+        "ORIGINAL_BUDGET": 0,
+        "children": []
+      }
+    ]
+  },
+  {
+    "name": "Society Related Cost",
+    "level": 1,
+    "BUDGET": 853763173,
+    "ACTUAL_COSTS": 663228319,
+    "COMMITMENT": 0,
+    "ASSIGNED": 663228319,
+    "BUDGET_AVAIL": 190534854,
+    "ORIGINAL_BUDGET": 0,
+    "children": [
+      {
+        "name": "Society Related Cost",
+        "level": 2,
+        "BUDGET": 853763173,
+        "ACTUAL_COSTS": 663228319,
+        "COMMITMENT": 0,
+        "ASSIGNED": 663228319,
+        "BUDGET_AVAIL": 190534854,
+        "ORIGINAL_BUDGET": 0,
+        "children": [
+          {
+            "name": "Brokerage",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Corpus",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Gen.Expenses",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Rent",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          }
+        ]
+      }
+    ]
+  }
+]

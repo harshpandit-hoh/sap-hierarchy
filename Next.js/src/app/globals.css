@@ -1,0 +1,251 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+
+  /* House of Hiranandani brand tokens */
+  --color-hoh-maroon: var(--hoh-maroon);
+  --color-hoh-maroon-dark: var(--hoh-maroon-dark);
+  --color-hoh-maroon-light: var(--hoh-maroon-light);
+  --color-hoh-gold: var(--hoh-gold);
+  --color-hoh-gold-light: var(--hoh-gold-light);
+  --color-hoh-cream: var(--hoh-cream);
+  --color-hoh-ink: var(--hoh-ink);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.625rem;
+
+  /* HOH brand palette — sampled directly from the official logo */
+  --hoh-maroon: #901040;          /* primary brand color, wordmark */
+  --hoh-maroon-dark: #6e0c31;     /* hover / pressed state */
+  --hoh-maroon-light: #f5e6ec;    /* tinted background */
+  --hoh-gold: #c09050;            /* accent, square logo icon */
+  --hoh-gold-light: #f7ecd9;      /* gold tint background */
+  --hoh-cream: #faf7f2;           /* warm off-white surface */
+  --hoh-ink: #2a1d20;             /* warm near-black for body text */
+
+  --background: oklch(0.99 0.005 60);          /* warm white */
+  --foreground: var(--hoh-ink);
+  --card: #ffffff;
+  --card-foreground: var(--hoh-ink);
+  --popover: #ffffff;
+  --popover-foreground: var(--hoh-ink);
+  --primary: var(--hoh-maroon);
+  --primary-foreground: #ffffff;
+  --secondary: var(--hoh-cream);
+  --secondary-foreground: var(--hoh-ink);
+  --muted: #f5f3ef;
+  --muted-foreground: #6b5d63;
+  --accent: var(--hoh-gold-light);
+  --accent-foreground: #5a3d1a;
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: #ece6df;
+  --input: #ece6df;
+  --ring: var(--hoh-gold);
+  --chart-1: var(--hoh-maroon);
+  --chart-2: var(--hoh-gold);
+  --chart-3: #6b5d63;
+  --chart-4: #b89a7e;
+  --chart-5: #d9c3a8;
+  --sidebar: #ffffff;
+  --sidebar-foreground: var(--hoh-ink);
+  --sidebar-primary: var(--hoh-maroon);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: var(--hoh-cream);
+  --sidebar-accent-foreground: var(--hoh-ink);
+  --sidebar-border: #ece6df;
+  --sidebar-ring: var(--hoh-gold);
+}
+
+.dark {
+  --hoh-maroon: #c8364a;
+  --hoh-maroon-dark: #a02838;
+  --hoh-maroon-light: #3d1a26;
+  --hoh-gold: #d4a76a;
+  --hoh-gold-light: #2a2014;
+  --hoh-cream: #1a1416;
+  --hoh-ink: #f5ebe0;
+
+  --background: oklch(0.16 0.008 60);
+  --foreground: var(--hoh-ink);
+  --card: oklch(0.20 0.008 60);
+  --card-foreground: var(--hoh-ink);
+  --popover: oklch(0.20 0.008 60);
+  --popover-foreground: var(--hoh-ink);
+  --primary: var(--hoh-maroon);
+  --primary-foreground: #ffffff;
+  --secondary: oklch(0.25 0.008 60);
+  --secondary-foreground: var(--hoh-ink);
+  --muted: oklch(0.25 0.008 60);
+  --muted-foreground: oklch(0.7 0.01 60);
+  --accent: var(--hoh-gold-light);
+  --accent-foreground: var(--hoh-gold);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: var(--hoh-gold);
+  --chart-1: var(--hoh-maroon);
+  --chart-2: var(--hoh-gold);
+  --chart-3: oklch(0.7 0.01 60);
+  --chart-4: #8a7458;
+  --chart-5: #b89a7e;
+  --sidebar: oklch(0.20 0.008 60);
+  --sidebar-foreground: var(--hoh-ink);
+  --sidebar-primary: var(--hoh-maroon);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: oklch(0.25 0.008 60);
+  --sidebar-accent-foreground: var(--hoh-ink);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: var(--hoh-gold);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "tnum" 1, "ss01" 1;
+  }
+  /* Subtle premium scrollbars */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--hoh-gold);
+    opacity: 0.4;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--hoh-maroon);
+  }
+}
+
+@layer utilities {
+  /*
+   * Volumetric shadows — layered box-shadows that simulate soft, diffuse
+   * ambient occlusion rather than a single hard drop. Each utility stacks
+   * 3–5 shadows at increasing blur and offset so cards appear to float
+   * with realistic depth. Brand-tinted (warm maroon/gold undertone) so
+   * they read as part of the HOH palette, not generic gray.
+   */
+
+  /* Tile-level — KPI cards, chart panels */
+  .shadow-volumetric-sm {
+    box-shadow:
+      0 1px 2px rgba(144, 16, 64, 0.06),
+      0 4px 12px rgba(144, 16, 64, 0.08),
+      0 12px 32px rgba(144, 16, 64, 0.10),
+      0 24px 48px rgba(144, 16, 64, 0.05);
+  }
+
+  /* Panel-level — tree container, drawer */
+  .shadow-volumetric {
+    box-shadow:
+      0 2px 4px rgba(144, 16, 64, 0.08),
+      0 8px 20px rgba(144, 16, 64, 0.10),
+      0 24px 48px rgba(144, 16, 64, 0.12),
+      0 48px 80px rgba(144, 16, 64, 0.06);
+  }
+
+  /* Hero-level — featured KPI, drawer hero, modals */
+  .shadow-volumetric-lg {
+    box-shadow:
+      0 4px 8px rgba(144, 16, 64, 0.12),
+      0 12px 28px rgba(144, 16, 64, 0.14),
+      0 32px 56px rgba(144, 16, 64, 0.16),
+      0 64px 96px rgba(144, 16, 64, 0.08);
+  }
+
+  /* Maroon-tinted glow for the featured tile */
+  .shadow-volumetric-maroon {
+    box-shadow:
+      0 4px 8px rgba(144, 16, 64, 0.28),
+      0 16px 32px rgba(144, 16, 64, 0.32),
+      0 40px 64px rgba(144, 16, 64, 0.22);
+  }
+
+  /* Gold-tinted glow for the available tile */
+  .shadow-volumetric-gold {
+    box-shadow:
+      0 4px 8px rgba(192, 144, 80, 0.28),
+      0 16px 32px rgba(192, 144, 80, 0.30),
+      0 40px 64px rgba(192, 144, 80, 0.18);
+  }
+
+  .dark .shadow-volumetric-sm {
+    box-shadow:
+      0 1px 2px rgba(0, 0, 0, 0.30),
+      0 2px 8px rgba(0, 0, 0, 0.35),
+      0 8px 24px rgba(0, 0, 0, 0.30);
+  }
+  .dark .shadow-volumetric {
+    box-shadow:
+      0 1px 2px rgba(0, 0, 0, 0.40),
+      0 4px 12px rgba(0, 0, 0, 0.45),
+      0 16px 40px rgba(0, 0, 0, 0.40),
+      0 32px 64px rgba(0, 0, 0, 0.25);
+  }
+  .dark .shadow-volumetric-lg {
+    box-shadow:
+      0 2px 4px rgba(0, 0, 0, 0.50),
+      0 8px 20px rgba(0, 0, 0, 0.55),
+      0 24px 48px rgba(0, 0, 0, 0.50),
+      0 48px 96px rgba(0, 0, 0, 0.30);
+  }
+
+  /* Glassmorphic surface — used over the WebGL background */
+  .glass-surface {
+    background-color: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(16px) saturate(1.4);
+    -webkit-backdrop-filter: blur(16px) saturate(1.4);
+  }
+  .dark .glass-surface {
+    background-color: rgba(26, 20, 22, 0.72);
+  }
+}
