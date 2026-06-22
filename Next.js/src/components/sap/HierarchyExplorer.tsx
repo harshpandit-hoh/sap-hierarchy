@@ -23,7 +23,9 @@ export function HierarchyExplorer() {
   const [expandAll, setExpandAll] = useState(false);
   const [selected, setSelected] = useState<HierarchyNode | null>(null);
   const [drawerOpen, setDrawerOpen] = useState(false);
-  const [selectedPath, setSelectedPath] = useState<string[] | undefined>(undefined);
+  const [selectedPath, setSelectedPath] = useState<string[] | undefined>(
+    undefined,
+  );
   const { resolvedTheme } = useTheme();
 
   const fetchData = useCallback(async () => {
@@ -45,7 +47,7 @@ export function HierarchyExplorer() {
 
   const counts = useMemo(
     () => (data ? countByLevel(data) : { l1: 0, l2: 0, l3: 0 }),
-    [data]
+    [data],
   );
   const totalBudget = useMemo(() => (data ? l1Sum(data, "BUDGET") : 0), [data]);
 
@@ -70,7 +72,7 @@ export function HierarchyExplorer() {
       setSelectedPath(path);
       setDrawerOpen(true);
     },
-    [data]
+    [data],
   );
 
   const onSelectChild = useCallback(
@@ -82,7 +84,7 @@ export function HierarchyExplorer() {
       setSelected(child);
       setSelectedPath(path);
     },
-    [selected, selectedPath, data]
+    [selected, selectedPath, data],
   );
 
   // GSAP entrance refs — staggered fade-rise on mount.
@@ -131,10 +133,11 @@ export function HierarchyExplorer() {
         >
           <div data-gsap-item>
             <h1 className="text-[22px] font-semibold tracking-tight text-foreground sm:text-[26px]">
-              Project Budget Explorer
+              Maitri Park Budget Explorer
             </h1>
             <p className="mt-0.5 text-[12.5px] text-muted-foreground">
-              {counts.l1} major groups · {counts.l2} sub-categories · {counts.l3} line items
+              {counts.l1} major groups · {counts.l2} sub-categories ·{" "}
+              {counts.l3} line items
             </p>
           </div>
         </section>
@@ -156,7 +159,11 @@ export function HierarchyExplorer() {
               Hierarchy
             </h2>
             <div className="flex items-center gap-2">
-              <SearchBar value={search} onChange={setSearch} matchCount={matchCount} />
+              <SearchBar
+                value={search}
+                onChange={setSearch}
+                matchCount={matchCount}
+              />
               <Toolbar
                 expandAll={expandAll}
                 onExpandAll={() => setExpandAll(true)}

@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "House of Hiranandani · Project Budget Explorer",
+  title: "House of Hiranandani · Maitri Park Budget Explorer",
   description:
     "Executive financial hierarchy explorer for House of Hiranandani project budgets.",
 };

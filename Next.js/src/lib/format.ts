@@ -1,4 +1,9 @@
-import { HierarchyNode, HierarchyData, MetricKey, METRIC_KEYS } from "./hierarchy-types";
+import {
+  HierarchyNode,
+  HierarchyData,
+  MetricKey,
+  METRIC_KEYS,
+} from "./hierarchy-types";
 
 /**
  * Format a number in Indian Lakhs / Crores style grouping (uses en-IN).
@@ -6,7 +11,7 @@ import { HierarchyNode, HierarchyData, MetricKey, METRIC_KEYS } from "./hierarch
  * original SAP hierarchy viewer.
  */
 export function formatINR(value: number): string {
-  if (!Number.isFinite(value) || value === 0) return "—";
+  if (!Number.isFinite(value) || value === 0) return "0";
   return new Intl.NumberFormat("en-IN", {
     maximumFractionDigits: 0,
   }).format(value);
@@ -16,7 +21,7 @@ export function formatINR(value: number): string {
 export function formatCompactINR(value: number): string {
   if (!Number.isFinite(value) || value === 0) return "₹0";
   const abs = Math.abs(value);
-  const sign = value < 0 ? "-" : "";
+  const sign = value < 0 ? "0" : "";
   if (abs >= 1_00_00_000) {
     return `${sign}₹${(abs / 1_00_00_000).toFixed(2)} Cr`;
   }
@@ -36,18 +41,22 @@ export function formatNumber(value: number): string {
 }
 
 export function formatPercent(value: number, digits = 1): string {
-  if (!Number.isFinite(value)) return "—";
+  if (!Number.isFinite(value)) return "0";
   return `${value.toFixed(digits)}%`;
 }
 
 /** Utilization = ASSIGNED / BUDGET. Returns 0 when BUDGET is 0. */
-export function utilization(node: Pick<HierarchyNode, "ASSIGNED" | "BUDGET">): number {
+export function utilization(
+  node: Pick<HierarchyNode, "ASSIGNED" | "BUDGET">,
+): number {
   if (!node.BUDGET) return 0;
   return (node.ASSIGNED / node.BUDGET) * 100;
 }
 
 /** A node is "spent" when assigned ≥ budget (or budget is 0 and assigned > 0). */
-export function isOverBudget(node: Pick<HierarchyNode, "ASSIGNED" | "BUDGET">): boolean {
+export function isOverBudget(
+  node: Pick<HierarchyNode, "ASSIGNED" | "BUDGET">,
+): boolean {
   return node.BUDGET > 0 && node.ASSIGNED > node.BUDGET;
 }
 
@@ -112,7 +121,11 @@ export function flattenTree(tree: HierarchyData): FlatRow[] {
 }
 
 /** Count nodes at each level across the whole tree. */
-export function countByLevel(tree: HierarchyData): { l1: number; l2: number; l3: number } {
+export function countByLevel(tree: HierarchyData): {
+  l1: number;
+  l2: number;
+  l3: number;
+} {
   let l1 = 0,
     l2 = 0,
     l3 = 0;
