@@ -2,7 +2,6 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import Image from "next/image";
-import { useTheme } from "next-themes";
 import { HierarchyData, HierarchyNode } from "@/lib/hierarchy-types";
 import { l1Sum, countByLevel, flattenTree } from "@/lib/format";
 import { KpiCards } from "./KpiCards";
@@ -13,7 +12,6 @@ import { SearchBar } from "./SearchBar";
 import { Toolbar } from "./Toolbar";
 import { BrandHeader } from "./BrandHeader";
 import { LoadingState } from "./LoadingState";
-import { AmbientBackground } from "./AmbientBackground";
 import { useGsapEntrance } from "./useGsap";
 
 export function HierarchyExplorer() {
@@ -23,10 +21,7 @@ export function HierarchyExplorer() {
   const [expandAll, setExpandAll] = useState(false);
   const [selected, setSelected] = useState<HierarchyNode | null>(null);
   const [drawerOpen, setDrawerOpen] = useState(false);
-  const [selectedPath, setSelectedPath] = useState<string[] | undefined>(
-    undefined,
-  );
-  const { resolvedTheme } = useTheme();
+  const [selectedPath, setSelectedPath] = useState<string[] | undefined>(undefined);
 
   const fetchData = useCallback(async () => {
     try {
@@ -47,7 +42,7 @@ export function HierarchyExplorer() {
 
   const counts = useMemo(
     () => (data ? countByLevel(data) : { l1: 0, l2: 0, l3: 0 }),
-    [data],
+    [data]
   );
   const totalBudget = useMemo(() => (data ? l1Sum(data, "BUDGET") : 0), [data]);
 
@@ -72,7 +67,7 @@ export function HierarchyExplorer() {
       setSelectedPath(path);
       setDrawerOpen(true);
     },
-    [data],
+    [data]
   );
 
   const onSelectChild = useCallback(
@@ -84,7 +79,7 @@ export function HierarchyExplorer() {
       setSelected(child);
       setSelectedPath(path);
     },
-    [selected, selectedPath, data],
+    [selected, selectedPath, data]
   );
 
   // GSAP entrance refs — staggered fade-rise on mount.
@@ -119,10 +114,7 @@ export function HierarchyExplorer() {
   }
 
   return (
-    <div className="relative min-h-screen">
-      {/* WebGL ambient background — fixed, behind everything */}
-      <AmbientBackground dark={resolvedTheme === "dark"} />
-
+    <div className="relative min-h-screen bg-ambient">
       <BrandHeader />
 
       <main className="relative mx-auto w-full max-w-[1400px] space-y-6 px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
@@ -133,11 +125,10 @@ export function HierarchyExplorer() {
         >
           <div data-gsap-item>
             <h1 className="text-[22px] font-semibold tracking-tight text-foreground sm:text-[26px]">
-              Maitri Park Budget Explorer
+              Project Budget Explorer
             </h1>
             <p className="mt-0.5 text-[12.5px] text-muted-foreground">
-              {counts.l1} major groups · {counts.l2} sub-categories ·{" "}
-              {counts.l3} line items
+              {counts.l1} major groups · {counts.l2} sub-categories · {counts.l3} line items
             </p>
           </div>
         </section>
@@ -159,11 +150,7 @@ export function HierarchyExplorer() {
               Hierarchy
             </h2>
             <div className="flex items-center gap-2">
-              <SearchBar
-                value={search}
-                onChange={setSearch}
-                matchCount={matchCount}
-              />
+              <SearchBar value={search} onChange={setSearch} matchCount={matchCount} />
               <Toolbar
                 expandAll={expandAll}
                 onExpandAll={() => setExpandAll(true)}
@@ -202,9 +189,11 @@ export function HierarchyExplorer() {
 function FooterStrip() {
   return (
     <footer className="mt-10 flex items-center justify-between border-t border-border pt-5">
-            <img
-        src="/sap-hierarchy/hoh-footer-logo.webp"
+      <Image
+        src="/hoh-footer-logo.webp"
         alt="House of Hiranandani"
+        width={120}
+        height={60}
         className="h-7 w-auto opacity-80"
       />
       <span className="text-[10.5px] uppercase tracking-wider text-muted-foreground">

@@ -3,7 +3,6 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
 import { ThemeProvider } from "@/components/theme-provider";
-import { SmoothScroll } from "@/components/sap/SmoothScroll";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,7 +17,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "House of Hiranandani · Maitri Park Budget Explorer",
   description:
-    "Executive financial hierarchy explorer for House of Hiranandani project budgets.",
+    "Executive financial hierarchy explorer for House of Hiranandani Maitri Park project budgets.",
 };
 
 export default function RootLayout({
@@ -37,9 +36,7 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-        {/*  <SmoothScroll> */}
-	{children}
-	{/* </SmoothScroll> */}
+          {children}
           <Toaster />
         </ThemeProvider>
       </body>

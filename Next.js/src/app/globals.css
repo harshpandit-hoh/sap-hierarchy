@@ -239,13 +239,30 @@
       0 48px 96px rgba(0, 0, 0, 0.30);
   }
 
-  /* Glassmorphic surface — used over the WebGL background */
+  /* Solid surface — replaces the previous glassmorphic backdrop-blur.
+   * backdrop-filter is extremely expensive on low-end devices (it
+   * re-rasterizes on every frame), so we use a plain solid background
+   * instead. The volumetric shadows still provide depth. */
   .glass-surface {
-    background-color: rgba(255, 255, 255, 0.72);
-    backdrop-filter: blur(16px) saturate(1.4);
-    -webkit-backdrop-filter: blur(16px) saturate(1.4);
+    background-color: var(--card);
   }
   .dark .glass-surface {
-    background-color: rgba(26, 20, 22, 0.72);
+    background-color: var(--card);
+  }
+
+  /* Lightweight CSS radial gradient that replaces the WebGL shader.
+   * Zero GPU cost — it's a static background painted once. Gives a
+   * subtle warm wash in brand colors without animation overhead. */
+  .bg-ambient {
+    background:
+      radial-gradient(ellipse 80% 50% at 20% 0%, rgba(144, 16, 64, 0.05), transparent 70%),
+      radial-gradient(ellipse 60% 40% at 80% 10%, rgba(192, 144, 80, 0.06), transparent 60%),
+      var(--background);
+  }
+  .dark .bg-ambient {
+    background:
+      radial-gradient(ellipse 80% 50% at 20% 0%, rgba(144, 16, 64, 0.12), transparent 70%),
+      radial-gradient(ellipse 60% 40% at 80% 10%, rgba(192, 144, 80, 0.08), transparent 60%),
+      var(--background);
   }
 }

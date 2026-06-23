@@ -65,19 +65,35 @@ export function HierarchyTree({
   }, [searchQuery, data]);
 
   return (
-    <div className="overflow-hidden rounded-xl border border-border glass-surface shadow-volumetric">
-      {/* Header — matches the original index.html (#ebedf0 background) */}
-      <div className="grid grid-cols-[minmax(280px,3fr)_repeat(6,minmax(110px,1.2fr))] items-center gap-2 border-b border-border bg-[#ebedf0] px-5 py-3 text-[10px] font-bold uppercase tracking-[0.5px] text-[#4a5568] dark:bg-[#2a2a2a] dark:text-[#a0a0a0]">
-        <div>Category</div>
-        {METRIC_COLS.map((k) => (
-          <div key={k} className="text-right">
-            {METRIC_LABELS[k]}
+    <div className="overflow-hidden rounded-2xl border border-border glass-surface shadow-volumetric">
+      {/* Horizontal scroll wrapper — lets the 7-column grid scroll
+          sideways on narrow screens (tablets, phones, small laptops)
+          without clipping the metric columns. overflow-hidden on the
+          parent clips the inner content to the rounded corners. */}
+      <div
+        className="overflow-x-auto overflow-y-hidden"
+        style={{ WebkitOverflowScrolling: "touch" }}
+      >
+        {/* Inner container — dynamically resizable:
+            - w-full: fills 100% of the parent on desktop (table stretches to full width)
+            - min-w-max: on mobile, grows to the grid's natural content width so
+              the table scrolls horizontally instead of squishing columns.
+            Together these make the table fill available space on wide screens
+            and scroll on narrow screens, with colored backgrounds always
+            extending to the full table width. */}
+        <div className="w-full min-w-max">
+          {/* Header — matches the original index.html (#ebedf0 background) */}
+          <div className="grid w-full grid-cols-[minmax(280px,3fr)_repeat(6,minmax(110px,1.2fr))] items-center gap-2 border-b border-border bg-[#ebedf0] px-5 py-3 text-[10px] font-bold uppercase tracking-[0.5px] text-[#4a5568] dark:bg-[#2a2a2a] dark:text-[#a0a0a0]">
+            <div>Category</div>
+            {METRIC_COLS.map((k) => (
+              <div key={k} className="text-right">
+                {METRIC_LABELS[k]}
+              </div>
+            ))}
           </div>
-        ))}
-      </div>
 
-      <div className="divide-y divide-border/40">
-        <AnimatePresence initial={false}>
+          <div className="divide-y divide-border/40">
+            <AnimatePresence initial={false}>
           {data.map((node, i) => (
             <TreeRow
               key={`${node.name}-${i}`}
@@ -93,6 +109,8 @@ export function HierarchyTree({
             />
           ))}
         </AnimatePresence>
+          </div>
+        </div>
       </div>
     </div>
   );
@@ -136,10 +154,10 @@ function TreeRow({
     {
       // L1 — peach (#f8cbad / #c65911) per original index.html
       row: cn(
-        "bg-[#f8cbad] dark:bg-[#5a3a28]",
+        "bg-[#f8cbad] text-[#c65911] dark:bg-[#5a3a28] dark:text-[#f0c8a8]",
         "hover:brightness-97 dark:hover:bg-[#6a4530]"
       ),
-      label: "text-[14px] font-semibold text-[#c65911] dark:text-[#f0c8a8]",
+      label: "text-[14px] font-semibold",
       caret: "text-[#c65911] dark:text-[#f0c8a8]",
       chip:
         "bg-[#f4b084] text-[#c65911] dark:bg-[#3a2818] dark:text-[#f0c8a8]",
@@ -149,10 +167,10 @@ function TreeRow({
     {
       // L2 — cream (#fff2cc / #7f6000) per original index.html
       row: cn(
-        "bg-[#fff2cc] dark:bg-[#4a4020]",
+        "bg-[#fff2cc] text-[#7f6000] dark:bg-[#4a4020] dark:text-[#f0e0a0]",
         "hover:brightness-96 dark:hover:bg-[#5a5030]"
       ),
-      label: "text-[13px] font-medium text-[#7f6000] dark:text-[#f0e0a0]",
+      label: "text-[13px] font-medium",
       caret: "text-[#7f6000] dark:text-[#f0e0a0]",
       chip:
         "bg-[#ffe699] text-[#7f6000] dark:bg-[#3a3018] dark:text-[#f0e0a0]",
@@ -162,10 +180,10 @@ function TreeRow({
     {
       // L3 — white (#ffffff / #333333) per original index.html
       row: cn(
-        "bg-white dark:bg-card",
+        "bg-white text-[#333333] dark:bg-card dark:text-foreground/90",
         "hover:bg-[#f8f8f8] dark:hover:bg-muted/30"
       ),
-      label: "text-[12.5px] font-normal text-[#333333] dark:text-foreground/90",
+      label: "text-[12.5px] font-normal",
       caret: "text-[#666666] dark:text-muted-foreground",
       chip:
         "bg-[#f0f0f0] text-[#333333] dark:bg-muted dark:text-muted-foreground",
@@ -199,7 +217,7 @@ function TreeRow({
           }
         }}
         className={cn(
-          "group grid cursor-pointer grid-cols-[minmax(280px,3fr)_repeat(6,minmax(110px,1.2fr))] items-center gap-2 px-5 py-3 outline-none transition-colors",
+          "group grid w-full cursor-pointer grid-cols-[minmax(280px,3fr)_repeat(6,minmax(110px,1.2fr))] items-center gap-2 px-5 py-3 outline-none transition-colors",
           "focus-visible:ring-2 focus-visible:ring-[#c09050]/60",
           style.row,
           isSelected && "ring-2 ring-inset ring-[#901040]/40"
@@ -261,20 +279,16 @@ function TreeRow({
         </div>
 
         {/* Metric cells — inherit the row's text color per the original
-            index.html. Zero values are muted to "—" for scannability. */}
+            index.html. Zeros render as "0.00" so single-digit values
+            have enough visual weight to be clearly visible at a glance. */}
         {METRIC_COLS.map((k) => {
           const v = node[k];
           return (
             <div
               key={k}
-              className={cn(
-                "text-right font-mono text-[12.5px] tabular-nums",
-                v === 0
-                  ? "text-current/35"
-                  : "text-current"
-              )}
+              className="text-right font-mono text-[12.5px] tabular-nums text-current"
             >
-              {formatINR(v)}
+              {v === 0 ? "0.00" : formatINR(v)}
             </div>
           );
         })}

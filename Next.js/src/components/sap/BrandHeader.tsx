@@ -21,7 +21,14 @@ export function BrandHeader() {
         <div
           className="flex items-center gap-3"
         >
-      <img src="/sap-hierarchy/hoh-logo.png" alt="Logo" className="w-[120px] h-auto" />
+          <Image
+            src="/hoh-logo.png"
+            alt="House of Hiranandani"
+            width={200}
+            height={50}
+            priority
+            className="h-9 w-auto sm:h-10"
+          />
         </div>
 
         <div className="flex items-center gap-2">
@@ -38,7 +45,7 @@ export function BrandHeader() {
                 rel="noopener noreferrer"
               >
                 <ExternalLink className="h-3.5 w-3.5" />
-                <span className="hidden sm:inline">Excel Sheet</span>
+                <span className="hidden sm:inline"> Download Excel Sheet</span>
                 <span className="sm:hidden">Sheet</span>
               </a>
             </Button>

@@ -47,7 +47,6 @@ export function NodeDetailDrawer({
     <Sheet open={open} onOpenChange={onOpenChange}>
       <SheetContent
         side="right"
-        data-lenis-prevent
         className="w-full overflow-y-auto border-l border-border bg-background sm:max-w-md lg:max-w-lg"
       >
         <AnimatePresence mode="wait">
@@ -217,7 +216,7 @@ function DrawerBody({
               {children.length} children
             </h3>
           </div>
-          <div data-lenis-prevent className="max-h-72 overflow-y-auto rounded-lg border border-border bg-card">
+          <div className="max-h-72 overflow-y-auto rounded-lg border border-border bg-card">
             {children
               .slice()
               .sort((a, b) => b.BUDGET - a.BUDGET)
