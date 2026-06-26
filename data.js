@@ -3,10 +3,10 @@ const hierarchyData = [
     "name": "Engineering Cost",
     "level": 1,
     "BUDGET": 5644512495,
-    "ACTUAL_COSTS": 548538947,
-    "COMMITMENT": 4870390774,
-    "ASSIGNED": 5418929721,
-    "BUDGET_AVAIL": 225582779,
+    "ACTUAL_COSTS": 534208491,
+    "COMMITMENT": 4884230885,
+    "ASSIGNED": 5418439378,
+    "BUDGET_AVAIL": 226073122,
     "ORIGINAL_BUDGET": 0,
     "children": [
       {
@@ -30,16 +30,6 @@ const hierarchyData = [
             "ORIGINAL_BUDGET": 0
           },
           {
-            "name": "MEP Service",
-            "level": 3,
-            "BUDGET": 28091570,
-            "ACTUAL_COSTS": 1209758,
-            "COMMITMENT": 2869250,
-            "ASSIGNED": 4079008,
-            "BUDGET_AVAIL": 24012563,
-            "ORIGINAL_BUDGET": 0
-          },
-          {
             "name": "Other Consultant",
             "level": 3,
             "BUDGET": 2356208,
@@ -58,6 +48,16 @@ const hierarchyData = [
             "ASSIGNED": 5894042,
             "BUDGET_AVAIL": 23278343,
             "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "MEP Service",
+            "level": 3,
+            "BUDGET": 28091570,
+            "ACTUAL_COSTS": 1209758,
+            "COMMITMENT": 2869250,
+            "ASSIGNED": 4079008,
+            "BUDGET_AVAIL": 24012563,
+            "ORIGINAL_BUDGET": 0
           }
         ]
       },
@@ -70,18 +70,7 @@ const hierarchyData = [
         "ASSIGNED": 0,
         "BUDGET_AVAIL": 0,
         "ORIGINAL_BUDGET": 0,
-        "children": [
-          {
-            "name": "Contingency",
-            "level": 3,
-            "BUDGET": 0,
-            "ACTUAL_COSTS": 0,
-            "COMMITMENT": 0,
-            "ASSIGNED": 0,
-            "BUDGET_AVAIL": 0,
-            "ORIGINAL_BUDGET": 0
-          }
-        ]
+        "children": []
       },
       {
         "name": "Elevation Work",
@@ -92,18 +81,7 @@ const hierarchyData = [
         "ASSIGNED": 3480722,
         "BUDGET_AVAIL": 0,
         "ORIGINAL_BUDGET": 0,
-        "children": [
-          {
-            "name": "Elevation Work",
-            "level": 3,
-            "BUDGET": 3480722,
-            "ACTUAL_COSTS": 0,
-            "COMMITMENT": 3480722,
-            "ASSIGNED": 3480722,
-            "BUDGET_AVAIL": 0,
-            "ORIGINAL_BUDGET": 0
-          }
-        ]
+        "children": []
       },
       {
         "name": "Escalation",
@@ -114,40 +92,18 @@ const hierarchyData = [
         "ASSIGNED": 0,
         "BUDGET_AVAIL": 0,
         "ORIGINAL_BUDGET": 0,
-        "children": [
-          {
-            "name": "Escalation",
-            "level": 3,
-            "BUDGET": 0,
-            "ACTUAL_COSTS": 0,
-            "COMMITMENT": 0,
-            "ASSIGNED": 0,
-            "BUDGET_AVAIL": 0,
-            "ORIGINAL_BUDGET": 0
-          }
-        ]
+        "children": []
       },
       {
         "name": "Excavation",
         "level": 2,
         "BUDGET": 294544989,
-        "ACTUAL_COSTS": 79321934,
-        "COMMITMENT": 181573605,
+        "ACTUAL_COSTS": 76970288,
+        "COMMITMENT": 183925251,
         "ASSIGNED": 260895538,
         "BUDGET_AVAIL": 33649450,
         "ORIGINAL_BUDGET": 0,
-        "children": [
-          {
-            "name": "Excavation",
-            "level": 3,
-            "BUDGET": 294544989,
-            "ACTUAL_COSTS": 79321934,
-            "COMMITMENT": 181573605,
-            "ASSIGNED": 260895538,
-            "BUDGET_AVAIL": 33649450,
-            "ORIGINAL_BUDGET": 0
-          }
-        ]
+        "children": []
       },
       {
         "name": "External Development",
@@ -158,18 +114,7 @@ const hierarchyData = [
         "ASSIGNED": 11884267,
         "BUDGET_AVAIL": 337,
         "ORIGINAL_BUDGET": 0,
-        "children": [
-          {
-            "name": "External Development",
-            "level": 3,
-            "BUDGET": 11884604,
-            "ACTUAL_COSTS": 8663,
-            "COMMITMENT": 11875605,
-            "ASSIGNED": 11884267,
-            "BUDGET_AVAIL": 337,
-            "ORIGINAL_BUDGET": 0
-          }
-        ]
+        "children": []
       },
       {
         "name": "Finishing Works",
@@ -193,16 +138,6 @@ const hierarchyData = [
           },
           {
             "name": "Air Conditioning",
-            "level": 3,
-            "BUDGET": 0,
-            "ACTUAL_COSTS": 0,
-            "COMMITMENT": 0,
-            "ASSIGNED": 0,
-            "BUDGET_AVAIL": 0,
-            "ORIGINAL_BUDGET": 0
-          },
-          {
-            "name": "Amenities / Club House",
             "level": 3,
             "BUDGET": 0,
             "ACTUAL_COSTS": 0,
@@ -252,16 +187,6 @@ const hierarchyData = [
             "ORIGINAL_BUDGET": 0
           },
           {
-            "name": "Flooring , Marble & Tiles",
-            "level": 3,
-            "BUDGET": 55318192,
-            "ACTUAL_COSTS": 0,
-            "COMMITMENT": 55318192,
-            "ASSIGNED": 55318192,
-            "BUDGET_AVAIL": 0,
-            "ORIGINAL_BUDGET": 0
-          },
-          {
             "name": "Modular Kitchen",
             "level": 3,
             "BUDGET": 0,
@@ -290,6 +215,26 @@ const hierarchyData = [
             "ASSIGNED": 179841,
             "BUDGET_AVAIL": 43180,
             "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Flooring , Marble & Tiles",
+            "level": 3,
+            "BUDGET": 55318192,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 55318192,
+            "ASSIGNED": 55318192,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Amenities / Club House",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
           }
         ]
       },
@@ -302,39 +247,18 @@ const hierarchyData = [
         "ASSIGNED": 0,
         "BUDGET_AVAIL": 0,
         "ORIGINAL_BUDGET": 0,
-        "children": [
-          {
-            "name": "IGBC Cost",
-            "level": 3,
-            "BUDGET": 0,
-            "ACTUAL_COSTS": 0,
-            "COMMITMENT": 0,
-            "ASSIGNED": 0,
-            "BUDGET_AVAIL": 0,
-            "ORIGINAL_BUDGET": 0
-          }
-        ]
+        "children": []
       },
       {
         "name": "MEP Work",
         "level": 2,
         "BUDGET": 59023013,
-        "ACTUAL_COSTS": 23643427,
-        "COMMITMENT": 13941309,
-        "ASSIGNED": 37584736,
-        "BUDGET_AVAIL": 21438276,
+        "ACTUAL_COSTS": 23324217,
+        "COMMITMENT": 13952859,
+        "ASSIGNED": 37277076,
+        "BUDGET_AVAIL": 21745936,
         "ORIGINAL_BUDGET": 0,
         "children": [
-          {
-            "name": "Cp & Sanitary Fittings",
-            "level": 3,
-            "BUDGET": 0,
-            "ACTUAL_COSTS": 0,
-            "COMMITMENT": 0,
-            "ASSIGNED": 0,
-            "BUDGET_AVAIL": 0,
-            "ORIGINAL_BUDGET": 0
-          },
           {
             "name": "DG",
             "level": 3,
@@ -348,21 +272,11 @@ const hierarchyData = [
           {
             "name": "Electrical",
             "level": 3,
-            "BUDGET": 49088067,
-            "ACTUAL_COSTS": 16816759,
+            "BUDGET": 49088063,
+            "ACTUAL_COSTS": 16509099,
             "COMMITMENT": 12053894,
-            "ASSIGNED": 28870653,
-            "BUDGET_AVAIL": 20217414,
-            "ORIGINAL_BUDGET": 0
-          },
-          {
-            "name": "Electricity, Water Charges & Rain Water Harvesting",
-            "level": 3,
-            "BUDGET": 638304,
-            "ACTUAL_COSTS": 559430,
-            "COMMITMENT": 67450,
-            "ASSIGNED": 626880,
-            "BUDGET_AVAIL": 11424,
+            "ASSIGNED": 28562993,
+            "BUDGET_AVAIL": 20525070,
             "ORIGINAL_BUDGET": 0
           },
           {
@@ -406,16 +320,6 @@ const hierarchyData = [
             "ORIGINAL_BUDGET": 0
           },
           {
-            "name": "Mechanical Works",
-            "level": 3,
-            "BUDGET": 569907,
-            "ACTUAL_COSTS": 166310,
-            "COMMITMENT": 25702,
-            "ASSIGNED": 192012,
-            "BUDGET_AVAIL": 377894,
-            "ORIGINAL_BUDGET": 0
-          },
-          {
             "name": "Parking Management",
             "level": 3,
             "BUDGET": 0,
@@ -444,6 +348,36 @@ const hierarchyData = [
             "ASSIGNED": 24200,
             "BUDGET_AVAIL": 4356,
             "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Mechanical Works",
+            "level": 3,
+            "BUDGET": 569907,
+            "ACTUAL_COSTS": 166310,
+            "COMMITMENT": 25702,
+            "ASSIGNED": 192012,
+            "BUDGET_AVAIL": 377894,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Cp & Sanitary Fittings",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Electricity, Water Charges & Rain Water Harvesting",
+            "level": 3,
+            "BUDGET": 638304,
+            "ACTUAL_COSTS": 547880,
+            "COMMITMENT": 79000,
+            "ASSIGNED": 626880,
+            "BUDGET_AVAIL": 11424,
+            "ORIGINAL_BUDGET": 0
           }
         ]
       },
@@ -456,51 +390,28 @@ const hierarchyData = [
         "ASSIGNED": 270815,
         "BUDGET_AVAIL": 11953,
         "ORIGINAL_BUDGET": 0,
-        "children": [
-          {
-            "name": "Safety",
-            "level": 3,
-            "BUDGET": 282768,
-            "ACTUAL_COSTS": 226313,
-            "COMMITMENT": 44502,
-            "ASSIGNED": 270815,
-            "BUDGET_AVAIL": 11953,
-            "ORIGINAL_BUDGET": 0
-          }
-        ]
-      },
-      {
-        "name": "Shore Piling Works",
-        "level": 2,
-        "BUDGET": 349212003,
-        "ACTUAL_COSTS": 194570028,
-        "COMMITMENT": 114795277,
-        "ASSIGNED": 309365304,
-        "BUDGET_AVAIL": 39846698,
-        "ORIGINAL_BUDGET": 0,
-        "children": [
-          {
-            "name": "Shore Piling Works",
-            "level": 3,
-            "BUDGET": 349212003,
-            "ACTUAL_COSTS": 194570028,
-            "COMMITMENT": 114795277,
-            "ASSIGNED": 309365304,
-            "BUDGET_AVAIL": 39846698,
-            "ORIGINAL_BUDGET": 0
-          }
-        ]
+        "children": []
       },
       {
         "name": "Site Establishment",
         "level": 2,
         "BUDGET": 94432473,
-        "ACTUAL_COSTS": 71210344,
-        "COMMITMENT": 13125385,
-        "ASSIGNED": 84335728,
-        "BUDGET_AVAIL": 10096746,
+        "ACTUAL_COSTS": 70867534,
+        "COMMITMENT": 13285511,
+        "ASSIGNED": 84153045,
+        "BUDGET_AVAIL": 10279429,
         "ORIGINAL_BUDGET": 0,
         "children": [
+          {
+            "name": "Site Establishment (Other",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
           {
             "name": "Fencing Work",
             "level": 3,
@@ -515,20 +426,10 @@ const hierarchyData = [
             "name": "Garden Development",
             "level": 3,
             "BUDGET": 23004720,
-            "ACTUAL_COSTS": 16810411,
-            "COMMITMENT": 4038750,
-            "ASSIGNED": 20849161,
-            "BUDGET_AVAIL": 2155560,
-            "ORIGINAL_BUDGET": 0
-          },
-          {
-            "name": "Site Establishment (Other",
-            "level": 3,
-            "BUDGET": 15418182,
-            "ACTUAL_COSTS": 11894397,
-            "COMMITMENT": 104941,
-            "ASSIGNED": 11999337,
-            "BUDGET_AVAIL": 3418845,
+            "ACTUAL_COSTS": 16498101,
+            "COMMITMENT": 4260059,
+            "ASSIGNED": 20758161,
+            "BUDGET_AVAIL": 2246560,
             "ORIGINAL_BUDGET": 0
           }
         ]
@@ -543,6 +444,16 @@ const hierarchyData = [
         "BUDGET_AVAIL": 1771955,
         "ORIGINAL_BUDGET": 0,
         "children": [
+          {
+            "name": "Waterproofing",
+            "level": 3,
+            "BUDGET": 39129170,
+            "ACTUAL_COSTS": 15292236,
+            "COMMITMENT": 23833537,
+            "ASSIGNED": 39125776,
+            "BUDGET_AVAIL": 3400,
+            "ORIGINAL_BUDGET": 0
+          },
           {
             "name": "Civil Work",
             "level": 3,
@@ -562,18 +473,19 @@ const hierarchyData = [
             "ASSIGNED": 965815426,
             "BUDGET_AVAIL": 0,
             "ORIGINAL_BUDGET": 0
-          },
-          {
-            "name": "Waterproofing",
-            "level": 3,
-            "BUDGET": 39129170,
-            "ACTUAL_COSTS": 15292236,
-            "COMMITMENT": 23833537,
-            "ASSIGNED": 39125776,
-            "BUDGET_AVAIL": 3400,
-            "ORIGINAL_BUDGET": 0
           }
         ]
+      },
+      {
+        "name": "Shore Piling Works",
+        "level": 2,
+        "BUDGET": 349212003,
+        "ACTUAL_COSTS": 183253238,
+        "COMMITMENT": 126112066,
+        "ASSIGNED": 309365304,
+        "BUDGET_AVAIL": 39846698,
+        "ORIGINAL_BUDGET": 0,
+        "children": []
       }
     ]
   },
@@ -600,21 +512,21 @@ const hierarchyData = [
           {
             "name": "Consultancy",
             "level": 3,
-            "BUDGET": 24824204,
-            "ACTUAL_COSTS": 15787145,
+            "BUDGET": 239871812,
+            "ACTUAL_COSTS": 90625950,
             "COMMITMENT": 0,
-            "ASSIGNED": 15787145,
-            "BUDGET_AVAIL": 9037059,
+            "ASSIGNED": 90625950,
+            "BUDGET_AVAIL": 149245862,
             "ORIGINAL_BUDGET": 0
           },
           {
             "name": "Gen. Overheads",
             "level": 3,
-            "BUDGET": 545624,
-            "ACTUAL_COSTS": 122784,
+            "BUDGET": 586425280,
+            "ACTUAL_COSTS": 1324869,
             "COMMITMENT": 0,
-            "ASSIGNED": 122784,
-            "BUDGET_AVAIL": 422840,
+            "ASSIGNED": 1324869,
+            "BUDGET_AVAIL": 585100411,
             "ORIGINAL_BUDGET": 0
           },
           {
@@ -682,16 +594,6 @@ const hierarchyData = [
             "ORIGINAL_BUDGET": 0
           },
           {
-            "name": "Stamp Duty & Reg.",
-            "level": 3,
-            "BUDGET": 4,
-            "ACTUAL_COSTS": 0,
-            "COMMITMENT": 0,
-            "ASSIGNED": 0,
-            "BUDGET_AVAIL": 4,
-            "ORIGINAL_BUDGET": 0
-          },
-          {
             "name": "TDR Purchase",
             "level": 3,
             "BUDGET": 1484776995,
@@ -699,6 +601,16 @@ const hierarchyData = [
             "COMMITMENT": 0,
             "ASSIGNED": 30081200,
             "BUDGET_AVAIL": 1454695795,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
+            "name": "Stamp Duty & Reg.",
+            "level": 3,
+            "BUDGET": 4,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 4,
             "ORIGINAL_BUDGET": 0
           }
         ]
@@ -708,21 +620,21 @@ const hierarchyData = [
   {
     "name": "Overheads",
     "level": 1,
-    "BUDGET": 681595043,
-    "ACTUAL_COSTS": 42555721,
-    "COMMITMENT": 13776441,
-    "ASSIGNED": 56332164,
-    "BUDGET_AVAIL": 625262880,
+    "BUDGET": 673495043,
+    "ACTUAL_COSTS": 42356031,
+    "COMMITMENT": 13869732,
+    "ASSIGNED": 56225764,
+    "BUDGET_AVAIL": 617269280,
     "ORIGINAL_BUDGET": 0,
     "children": [
       {
         "name": "Overheads",
         "level": 2,
-        "BUDGET": 681595043,
-        "ACTUAL_COSTS": 42555721,
-        "COMMITMENT": 13776441,
-        "ASSIGNED": 56332164,
-        "BUDGET_AVAIL": 625262880,
+        "BUDGET": 673495043,
+        "ACTUAL_COSTS": 42356031,
+        "COMMITMENT": 13869732,
+        "ASSIGNED": 56225764,
+        "BUDGET_AVAIL": 617269280,
         "ORIGINAL_BUDGET": 0,
         "children": [
           {
@@ -739,10 +651,10 @@ const hierarchyData = [
             "name": "Admin & IFM",
             "level": 3,
             "BUDGET": 45769711,
-            "ACTUAL_COSTS": 13144393,
-            "COMMITMENT": 9405456,
-            "ASSIGNED": 22549850,
-            "BUDGET_AVAIL": 23219861,
+            "ACTUAL_COSTS": 12991775,
+            "COMMITMENT": 9486475,
+            "ASSIGNED": 22478250,
+            "BUDGET_AVAIL": 23291461,
             "ORIGINAL_BUDGET": 0
           },
           {
@@ -758,11 +670,11 @@ const hierarchyData = [
           {
             "name": "Gen. Overheads",
             "level": 3,
-            "BUDGET": 593979656,
-            "ACTUAL_COSTS": 1236885,
+            "BUDGET": 586425280,
+            "ACTUAL_COSTS": 1324869,
             "COMMITMENT": 0,
-            "ASSIGNED": 1236885,
-            "BUDGET_AVAIL": 592742771,
+            "ASSIGNED": 1324869,
+            "BUDGET_AVAIL": 585100411,
             "ORIGINAL_BUDGET": 0
           },
           {
@@ -789,8 +701,8 @@ const hierarchyData = [
             "name": "IT",
             "level": 3,
             "BUDGET": 22980411,
-            "ACTUAL_COSTS": 16239343,
-            "COMMITMENT": 4370985,
+            "ACTUAL_COSTS": 16227071,
+            "COMMITMENT": 4383257,
             "ASSIGNED": 20610329,
             "BUDGET_AVAIL": 2370083,
             "ORIGINAL_BUDGET": 0
@@ -808,11 +720,11 @@ const hierarchyData = [
           {
             "name": "Md'S Office",
             "level": 3,
-            "BUDGET": 12,
+            "BUDGET": 0,
             "ACTUAL_COSTS": 0,
             "COMMITMENT": 0,
             "ASSIGNED": 0,
-            "BUDGET_AVAIL": 12,
+            "BUDGET_AVAIL": 0,
             "ORIGINAL_BUDGET": 0
           }
         ]
@@ -862,11 +774,11 @@ const hierarchyData = [
           {
             "name": "Consultancy",
             "level": 3,
-            "BUDGET": 215047608,
-            "ACTUAL_COSTS": 74838805,
+            "BUDGET": 239871812,
+            "ACTUAL_COSTS": 90625950,
             "COMMITMENT": 0,
-            "ASSIGNED": 74838805,
-            "BUDGET_AVAIL": 140208803,
+            "ASSIGNED": 90625950,
+            "BUDGET_AVAIL": 149245862,
             "ORIGINAL_BUDGET": 0
           },
           {
@@ -882,11 +794,11 @@ const hierarchyData = [
           {
             "name": "Development/MRTP Charges (Land & Const.",
             "level": 3,
-            "BUDGET": 347660660,
-            "ACTUAL_COSTS": 35988200,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
             "COMMITMENT": 0,
-            "ASSIGNED": 35988200,
-            "BUDGET_AVAIL": 311672460,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
             "ORIGINAL_BUDGET": 0
           },
           {
@@ -970,16 +882,6 @@ const hierarchyData = [
             "ORIGINAL_BUDGET": 0
           },
           {
-            "name": "Municipal Charges",
-            "level": 3,
-            "BUDGET": 621831850,
-            "ACTUAL_COSTS": 621830636,
-            "COMMITMENT": 0,
-            "ASSIGNED": 621830636,
-            "BUDGET_AVAIL": 1214,
-            "ORIGINAL_BUDGET": 0
-          },
-          {
             "name": "N.A. Tax",
             "level": 3,
             "BUDGET": 4,
@@ -1050,6 +952,16 @@ const hierarchyData = [
             "ORIGINAL_BUDGET": 0
           },
           {
+            "name": "Remark / Noc Charges",
+            "level": 3,
+            "BUDGET": 0,
+            "ACTUAL_COSTS": 0,
+            "COMMITMENT": 0,
+            "ASSIGNED": 0,
+            "BUDGET_AVAIL": 0,
+            "ORIGINAL_BUDGET": 0
+          },
+          {
             "name": "Royalty",
             "level": 3,
             "BUDGET": 4,
@@ -1097,33 +1009,22 @@ const hierarchyData = [
     "name": "Sales & Marketing",
     "level": 1,
     "BUDGET": 876906366,
-    "ACTUAL_COSTS": 86798253,
-    "COMMITMENT": 24318276,
-    "ASSIGNED": 111116528,
-    "BUDGET_AVAIL": 765789838,
+    "ACTUAL_COSTS": 79134197,
+    "COMMITMENT": 18055866,
+    "ASSIGNED": 97190062,
+    "BUDGET_AVAIL": 779716304,
     "ORIGINAL_BUDGET": 0,
     "children": [
       {
         "name": "Sales & Marketing",
         "level": 2,
         "BUDGET": 876906366,
-        "ACTUAL_COSTS": 86798253,
-        "COMMITMENT": 24318276,
-        "ASSIGNED": 111116528,
-        "BUDGET_AVAIL": 765789838,
+        "ACTUAL_COSTS": 79134197,
+        "COMMITMENT": 18055866,
+        "ASSIGNED": 97190062,
+        "BUDGET_AVAIL": 779716304,
         "ORIGINAL_BUDGET": 0,
-        "children": [
-          {
-            "name": "Sales & Marketing",
-            "level": 3,
-            "BUDGET": 876906366,
-            "ACTUAL_COSTS": 86798253,
-            "COMMITMENT": 24318276,
-            "ASSIGNED": 111116528,
-            "BUDGET_AVAIL": 765789838,
-            "ORIGINAL_BUDGET": 0
-          }
-        ]
+        "children": []
       }
     ]
   },
@@ -1131,33 +1032,22 @@ const hierarchyData = [
     "name": "SFSG Cost",
     "level": 1,
     "BUDGET": 149957108,
-    "ACTUAL_COSTS": 114051614,
+    "ACTUAL_COSTS": 114051613,
     "COMMITMENT": 26158206,
-    "ASSIGNED": 140209820,
-    "BUDGET_AVAIL": 9747288,
+    "ASSIGNED": 140209819,
+    "BUDGET_AVAIL": 9747289,
     "ORIGINAL_BUDGET": 0,
     "children": [
       {
         "name": "SFSG Cost",
         "level": 2,
         "BUDGET": 149957108,
-        "ACTUAL_COSTS": 114051614,
+        "ACTUAL_COSTS": 114051613,
         "COMMITMENT": 26158206,
-        "ASSIGNED": 140209820,
-        "BUDGET_AVAIL": 9747288,
+        "ASSIGNED": 140209819,
+        "BUDGET_AVAIL": 9747289,
         "ORIGINAL_BUDGET": 0,
-        "children": [
-          {
-            "name": "SFSG Cost",
-            "level": 3,
-            "BUDGET": 149957108,
-            "ACTUAL_COSTS": 114051614,
-            "COMMITMENT": 26158206,
-            "ASSIGNED": 140209820,
-            "BUDGET_AVAIL": 9747288,
-            "ORIGINAL_BUDGET": 0
-          }
-        ]
+        "children": []
       }
     ]
   },
