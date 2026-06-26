@@ -9,5 +9,9 @@ const nextConfig: NextConfig = {
   },
   reactStrictMode: false,
 };
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['172.20.10.13'],
+}
 
 export default nextConfig;
