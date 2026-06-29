@@ -3,9 +3,9 @@
   "version": "0.2.0",
   "private": true,
   "scripts": {
-    "dev": "next dev -p 3013",
+    "dev": "next dev -p 3015",
     "build": "next build",
-    "start": "next start -p 3013",
+    "start": "next start -p 3015",
     "lint": "eslint .",
     "db:push": "prisma db push",
     "db:generate": "prisma generate",
