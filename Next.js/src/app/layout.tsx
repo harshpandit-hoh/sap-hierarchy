@@ -37,9 +37,9 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-        {/*  <SmoothScroll> */}
-	{children}
-	{/* </SmoothScroll> */}
+          {/*  <SmoothScroll> */}
+          {children}
+          {/* </SmoothScroll> */}
           <Toaster />
         </ThemeProvider>
       </body>

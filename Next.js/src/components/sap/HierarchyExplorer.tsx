@@ -30,7 +30,9 @@ export function HierarchyExplorer() {
 
   const fetchData = useCallback(async () => {
     try {
-      const res = await fetch("/api/hierarchy", { cache: "no-store" });
+      const res = await fetch("/sap-hierarchy-prod/api/hierarchy", {
+        cache: "no-store",
+      });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const json = await res.json();
       setData(json.data as HierarchyData);
@@ -202,7 +204,7 @@ export function HierarchyExplorer() {
 function FooterStrip() {
   return (
     <footer className="mt-10 flex items-center justify-between border-t border-border pt-5">
-            <img
+      <img
         src="/sap-hierarchy/hoh-footer-logo.webp"
         alt="House of Hiranandani"
         className="h-7 w-auto opacity-80"

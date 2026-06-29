@@ -17,7 +17,7 @@ import Lenis from "lenis";
 export function SmoothScroll({ children }: { children: ReactNode }) {
   useEffect(() => {
     const prefersReduced = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
+      "(prefers-reduced-motion: reduce)",
     ).matches;
     if (prefersReduced) return;
 

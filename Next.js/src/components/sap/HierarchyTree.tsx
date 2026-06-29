@@ -3,7 +3,12 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { Plus } from "lucide-react";
 import { useMemo, useState } from "react";
-import { HierarchyData, HierarchyNode, METRIC_KEYS, METRIC_LABELS } from "@/lib/hierarchy-types";
+import {
+  HierarchyData,
+  HierarchyNode,
+  METRIC_KEYS,
+  METRIC_LABELS,
+} from "@/lib/hierarchy-types";
 import { formatINR, isOverBudget } from "@/lib/format";
 import { cn } from "@/lib/utils";
 
@@ -26,7 +31,9 @@ export function HierarchyTree({
   onSelect,
   selectedName,
 }: HierarchyTreeProps) {
-  const [expanded, setExpanded] = useState<Set<string>>(() => new Set(defaultExpanded));
+  const [expanded, setExpanded] = useState<Set<string>>(
+    () => new Set(defaultExpanded),
+  );
   const isExpanded = (path: string) => expandAll || expanded.has(path);
 
   const toggle = (path: string) => {
@@ -45,12 +52,13 @@ export function HierarchyTree({
     const walk = (
       node: HierarchyNode,
       path: string,
-      ancestorPaths: string[]
+      ancestorPaths: string[],
     ): boolean => {
       let childMatched = false;
       for (const child of node.children ?? []) {
         const childPath = `${path}/${child.name}`;
-        if (walk(child, childPath, [...ancestorPaths, path])) childMatched = true;
+        if (walk(child, childPath, [...ancestorPaths, path]))
+          childMatched = true;
       }
       const selfMatched = node.name.toLowerCase().includes(q);
       if (selfMatched || childMatched) {
@@ -65,7 +73,7 @@ export function HierarchyTree({
   }, [searchQuery, data]);
 
   return (
-    <div className="overflow-hidden rounded-xl border border-border glass-surface shadow-volumetric">
+    <div className="overflow-auto rounded-xl border border-border glass-surface shadow-volumetric">
       {/* Header — matches the original index.html (#ebedf0 background) */}
       <div className="grid grid-cols-[minmax(280px,3fr)_repeat(6,minmax(110px,1.2fr))] items-center gap-2 border-b border-border bg-[#ebedf0] px-5 py-3 text-[10px] font-bold uppercase tracking-[0.5px] text-[#4a5568] dark:bg-[#2a2a2a] dark:text-[#a0a0a0]">
         <div>Category</div>
@@ -137,12 +145,11 @@ function TreeRow({
       // L1 — peach (#f8cbad / #c65911) per original index.html
       row: cn(
         "bg-[#f8cbad] dark:bg-[#5a3a28]",
-        "hover:brightness-97 dark:hover:bg-[#6a4530]"
+        "hover:brightness-97 dark:hover:bg-[#6a4530]",
       ),
       label: "text-[14px] font-semibold text-[#c65911] dark:text-[#f0c8a8]",
       caret: "text-[#c65911] dark:text-[#f0c8a8]",
-      chip:
-        "bg-[#f4b084] text-[#c65911] dark:bg-[#3a2818] dark:text-[#f0c8a8]",
+      chip: "bg-[#f4b084] text-[#c65911] dark:bg-[#3a2818] dark:text-[#f0c8a8]",
       dot: "#c65911",
       border: "border-[#f4b084] dark:border-[#5a3a28]",
     },
@@ -150,12 +157,11 @@ function TreeRow({
       // L2 — cream (#fff2cc / #7f6000) per original index.html
       row: cn(
         "bg-[#fff2cc] dark:bg-[#4a4020]",
-        "hover:brightness-96 dark:hover:bg-[#5a5030]"
+        "hover:brightness-96 dark:hover:bg-[#5a5030]",
       ),
       label: "text-[13px] font-medium text-[#7f6000] dark:text-[#f0e0a0]",
       caret: "text-[#7f6000] dark:text-[#f0e0a0]",
-      chip:
-        "bg-[#ffe699] text-[#7f6000] dark:bg-[#3a3018] dark:text-[#f0e0a0]",
+      chip: "bg-[#ffe699] text-[#7f6000] dark:bg-[#3a3018] dark:text-[#f0e0a0]",
       dot: "#7f6000",
       border: "border-[#ffe699] dark:border-[#4a4020]",
     },
@@ -163,12 +169,11 @@ function TreeRow({
       // L3 — white (#ffffff / #333333) per original index.html
       row: cn(
         "bg-white dark:bg-card",
-        "hover:bg-[#f8f8f8] dark:hover:bg-muted/30"
+        "hover:bg-[#f8f8f8] dark:hover:bg-muted/30",
       ),
       label: "text-[12.5px] font-normal text-[#333333] dark:text-foreground/90",
       caret: "text-[#666666] dark:text-muted-foreground",
-      chip:
-        "bg-[#f0f0f0] text-[#333333] dark:bg-muted dark:text-muted-foreground",
+      chip: "bg-[#f0f0f0] text-[#333333] dark:bg-muted dark:text-muted-foreground",
       dot: "#666666",
       border: "border-[#f0f0f0] dark:border-border",
     },
@@ -186,7 +191,10 @@ function TreeRow({
       key={path}
       initial={{ opacity: 0, y: 3 }}
       animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.22, delay: Math.min(indexInParent * 0.012, 0.1) }}
+      transition={{
+        duration: 0.22,
+        delay: Math.min(indexInParent * 0.012, 0.1),
+      }}
     >
       <div
         role="row"
@@ -202,7 +210,7 @@ function TreeRow({
           "group grid cursor-pointer grid-cols-[minmax(280px,3fr)_repeat(6,minmax(110px,1.2fr))] items-center gap-2 px-5 py-3 outline-none transition-colors",
           "focus-visible:ring-2 focus-visible:ring-[#c09050]/60",
           style.row,
-          isSelected && "ring-2 ring-inset ring-[#901040]/40"
+          isSelected && "ring-2 ring-inset ring-[#901040]/40",
         )}
       >
         {/* Label column */}
@@ -218,9 +226,9 @@ function TreeRow({
                 ? cn(
                     "cursor-pointer border-current/30 bg-current/5",
                     "hover:bg-current/15 hover:border-current/50 hover:shadow-sm",
-                    "active:scale-90"
+                    "active:scale-90",
                   )
-                : "pointer-events-none border-transparent opacity-0"
+                : "pointer-events-none border-transparent opacity-0",
             )}
           >
             <motion.span
@@ -228,7 +236,10 @@ function TreeRow({
               transition={{ duration: 0.25, ease: "easeInOut" }}
               className="flex items-center justify-center"
             >
-              <Plus className={cn("h-3.5 w-3.5", style.caret)} strokeWidth={2.5} />
+              <Plus
+                className={cn("h-3.5 w-3.5", style.caret)}
+                strokeWidth={2.5}
+              />
             </motion.span>
           </button>
           <div
@@ -247,7 +258,7 @@ function TreeRow({
             <span
               className={cn(
                 "ml-1 rounded-full px-1.5 py-0.5 text-[9.5px] font-semibold tabular-nums",
-                style.chip
+                style.chip,
               )}
             >
               {node.children?.length}
@@ -269,9 +280,7 @@ function TreeRow({
               key={k}
               className={cn(
                 "text-right font-mono text-[12.5px] tabular-nums",
-                v === 0
-                  ? "text-current/35"
-                  : "text-current"
+                v === 0 ? "text-current/35" : "text-current",
               )}
             >
               {formatINR(v)}
